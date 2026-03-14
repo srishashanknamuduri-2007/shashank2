@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart To-Do Pro V4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<header class="app-header">
+<h2>🚀 My Tasks</h2>
+<button id="darkModeBtn">🌙</button>
+</header>
+
+<div class="task-card">
+
+<input type="text" id="taskInput" placeholder="Add a task...">
+
+<select id="priority">
+<option value="High">🔴 High</option>
+<option value="Medium">🟡 Medium</option>
+<option value="Low">🟢 Low</option>
+</select>
+
+<input type="date" id="deadline">
+
+<input type="text" id="category" placeholder="Category">
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<input type="text" id="search" placeholder="🔍 Search">
+
+<div class="filters">
+<button onclick="filterTasks('all')">All</button>
+<button onclick="filterTasks('completed')">Done</button>
+<button onclick="filterTasks('pending')">Pending</button>
+</div>
+
+<div class="progress-container">
+<div id="progressBar"></div>
+</div>
+
+<h3 id="stats"></h3>
+
+<ul id="taskList"></ul>
+
+<div class="chart-box">
+<h3>📊 Productivity</h3>
+<canvas id="taskChart"></canvas>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
